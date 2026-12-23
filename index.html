@@ -3,251 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>운반박사 | 중고 물류장비 판매, 렌탈, 매입 (시안)</title>
-<meta name="description" content="운반박사 디자인 시안. 중고 롤테이너, 핸드자키, 스태커, 파렛트, 이동식 도크 판매와 렌탈, 매입.">
-<meta name="robots" content="noindex">
+<title>운반박사 | 중고 롤테이너, 핸드자키, 스태커, 파렛트 판매, 렌탈, 매입</title>
+<meta name="description" content="중고 롤테이너, 핸드자키, 스태커, 파렛트, 메쉬파레트, 이동식 도크를 팔고 빌려드립니다. 안 쓰는 장비는 매입합니다. 경기 김포 운반박사, 견적 문의 010-5087-2829.">
+<meta name="keywords" content="운반박사, 중고롤테이너, 롤테이너, 롤테이너렌탈, 중고핸드자키, 핸드자키, 중고스태커, 수동스태커, 반전동스태커, 스태커렌탈, 중고파렛트, 중고파레트, 플라스틱파레트, 메쉬파레트, 이동식도크, 이동식도크렌탈, 중고물류장비, 물류장비렌탈, 물류장비매입, 김포물류장비">
+<link rel="canonical" href="https://unbanbaksa.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="운반박사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="운반박사 | 중고 롤테이너, 핸드자키, 스태커, 파렛트 판매, 렌탈, 매입">
+<meta property="og:description" content="중고 롤테이너, 핸드자키, 스태커, 파렛트, 메쉬파레트, 이동식 도크를 팔고 빌려드립니다. 안 쓰는 장비는 매입합니다. 경기 김포 운반박사.">
+<meta property="og:url" content="https://unbanbaksa.vercel.app/">
+<meta property="og:image" content="https://unbanbaksa.vercel.app/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"운반박사","legalName":"주식회사 킴샵그룹","description":"중고 롤테이너, 핸드자키, 스태커, 파렛트, 메쉬파레트, 이동식 도크 판매, 렌탈, 매입","url":"https://unbanbaksa.vercel.app/","logo":"https://unbanbaksa.vercel.app/logo.png","image":"https://unbanbaksa.vercel.app/photos/yard-1.webp","telephone":"+82-10-5087-2829","email":"kimshop19@naver.com","address":{"@type":"PostalAddress","addressCountry":"KR","addressRegion":"경기도","addressLocality":"김포시","streetAddress":"양촌읍 유현삭시로 26-1"}}
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="site.css">
 <style>
-@font-face{font-family:"GmarketSans";font-weight:700;font-display:swap;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff") format("woff")}
-:root{
-  --g:#142B54; --g-d:#0E2042; --g-dd:#0A1731;
-  --o:#FA6202; --o-l:#FF8A3D; --o-t:#FFE4D1; --o-d:#B84600;
-  --ink:#0F1A33; --sub:#3D4860; --line:#CDD3DF; --bg2:#F1F3F7; --red:#CF3A30;
-  --body:"Pretendard",-apple-system,"Malgun Gothic",sans-serif;
-  --head:"GmarketSans","Pretendard","Malgun Gothic",sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{font-family:var(--body);font-size:19px;color:var(--ink);background:#fff;line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:4px solid var(--o);outline-offset:2px}
-.in{max-width:1180px;margin:0 auto;padding:0 28px}
-
-.draft{background:#111;color:#e5e5e5;font-size:15px;text-align:center;padding:8px 14px}
-.util{border-bottom:1px solid var(--line);font-size:16px;color:var(--sub)}
-.util .in{display:flex;justify-content:space-between;height:44px;align-items:center}
-.util b{color:var(--ink);font-weight:700}
-
-.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:3px solid var(--ink)}
-.top .in{display:flex;align-items:center;justify-content:space-between;height:88px;gap:20px}
-.brand{display:flex;align-items:center;gap:10px}
-.logo{display:block;width:248px;height:60px;overflow:hidden}
-.logo img{display:block;width:282px;height:auto;margin:-25px 0 0 -12px}
-.menu{display:flex;gap:38px;font-weight:700;font-size:20px}
-.menu a{padding:8px 0;border-bottom:4px solid transparent}
-.menu a:hover{border-color:var(--g)}
-.call{text-align:right;line-height:1.15}
-.call small{font-size:15px;color:var(--sub);font-weight:700}
-.call a{display:block;font-family:var(--head);font-size:34px;color:var(--g);letter-spacing:-.02em;padding-top:2px}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:64px;padding:0 32px;border-radius:10px;font-weight:800;font-size:21px;border:2px solid transparent;cursor:pointer;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.b-white{background:var(--o);color:var(--ink)}
-.b-white:hover{background:var(--o-l)}
-.b-ghost{border-color:#fff;color:#fff}
-.b-ghost:hover{background:rgba(255,255,255,.14)}
-.b-green{background:var(--o);color:var(--ink)}
-.b-green:hover{background:var(--o-l)}
-.b-dark{background:var(--ink);color:#fff}
-
-.hero{background:var(--g);color:#fff}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:44px;align-items:center;padding-top:64px;padding-bottom:116px}
-.hero h1{font-family:var(--head);font-size:clamp(38px,5vw,64px);line-height:1.25;letter-spacing:-.04em}
-.hero h1 span{color:var(--o-l)}
-.hero p{margin-top:22px;font-size:23px;line-height:1.55;color:#E3E9F5;max-width:24em}
-.hero-btns{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
-.check{justify-self:end;width:400px;background:#fff;color:var(--ink);border-radius:12px;padding:26px 26px 22px;transform:rotate(2deg);box-shadow:10px 10px 0 var(--g-dd)}
-.check h2{font-family:var(--head);font-size:25px;letter-spacing:-.03em;display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--ink);padding-bottom:12px}
-.check h2 small{font-family:var(--body);font-size:18px;font-weight:700;color:var(--sub)}
-.check ul{list-style:none}
-.check li{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:21px;font-weight:800}
-.check li i{font-size:32px;color:var(--o);flex:none;-webkit-text-stroke:1.2px var(--o)}
-.check li span{margin-left:auto;font-size:18px;font-weight:600;color:var(--sub);text-align:right}
-.check .ok{color:var(--ink);max-width:none;margin-top:16px;display:flex;justify-content:space-between;align-items:center;font-size:19px;font-weight:700}
-.check .ok b{font-family:var(--head);font-size:25px;color:var(--o-d);padding-top:3px}
-
-.pick{position:relative;margin-top:-58px;z-index:2}
-.pick ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border:3px solid var(--ink);border-radius:12px;box-shadow:7px 7px 0 var(--ink)}
-.pick li + li{border-left:3px solid var(--ink)}
-.pick a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:26px 28px}
-.pick a:hover{background:var(--bg2)}
-.pick b{display:block;font-family:var(--head);font-size:28px;letter-spacing:-.03em;line-height:1.3}
-.pick span span{font-size:18px;color:var(--sub)}
-.pick i{font-size:34px;color:var(--o)}
-
-.sec{padding:92px 0}
-.sec-h{font-family:var(--head);font-size:clamp(31px,3.6vw,44px);letter-spacing:-.04em;line-height:1.3}
-.sec-p{margin-top:12px;font-size:21px;color:var(--sub)}
-.asof{display:inline-block;margin-top:14px;font-size:16px;font-weight:700;color:var(--o-d);background:var(--o-t);padding:4px 10px}
-
-.board{margin-top:30px;width:100%;border-collapse:collapse;border:3px solid var(--ink)}
-.board th{background:var(--ink);color:#fff;font-weight:700;font-size:17px;padding:14px;text-align:left}
-.board td{padding:20px 14px;border-top:1px solid var(--line);vertical-align:middle}
-.board .nm{font-weight:800;font-size:23px;letter-spacing:-.02em}
-.board .im{width:178px;padding:12px 0 12px 14px}
-.shot{position:relative;width:164px;aspect-ratio:4 / 3;background:#D3D9E4;color:#3A4560;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:16px;font-weight:700}
-.shot i{font-size:28px}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#E4E8EF}
-.shot img.tall{object-fit:contain}
-.board .sp{color:var(--sub);font-size:17px}
-.board .pr{font-weight:800;font-size:26px;white-space:nowrap}
-.board .pr em{font-style:normal;font-weight:700;font-size:17px;margin-left:1px}
-.board .rt{color:var(--o-d);font-weight:800;font-size:21px;white-space:nowrap}
-.board .st{font-weight:700;font-size:19px;white-space:nowrap}
-.board td a{display:inline-flex;align-items:center;min-height:48px;border:2px solid var(--ink);border-radius:8px;padding:0 18px;font-weight:800;font-size:18px}
-.board td a:hover{background:var(--ink);color:#fff}
-.board-foot{margin-top:16px;font-size:18px;color:var(--sub)}
-
-.yard{background:var(--bg2)}
-.yard-grid{margin-top:32px;display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:210px 210px;gap:12px}
-.ph{background:#D3D9E4;color:#3A4560;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:17px;font-weight:700;text-align:center;padding:10px}
-.ph i{font-size:32px}
-.ph.big{grid-row:1 / 3}
-.ph.pic{padding:0;overflow:hidden}
-.ph.pic img{display:block;width:100%;height:100%;object-fit:cover}
-.yard-info{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 40px;font-size:19px;font-weight:600}
-.yard-info span{display:flex;gap:9px;align-items:center}
-.yard-info i{color:var(--o);font-size:26px}
-
-.rent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:64px;align-items:center}
-.rent ul{margin-top:26px;list-style:none;display:grid;gap:16px;font-size:20px}
-.rent li{padding-left:30px;position:relative}
-.rent li::before{content:"";position:absolute;left:0;top:.62em;width:16px;height:4px;background:var(--o)}
-.rent li b{font-weight:800}
-.bill{position:relative;background:#fff;border:1px solid #8C96A8;padding:32px 30px 26px;box-shadow:0 16px 34px rgba(15,26,51,.16);transform:rotate(1.2deg)}
-.bill h3{text-align:center;font-size:30px;letter-spacing:.5em;padding-left:.5em;font-weight:800}
-.bill .to{margin-top:18px;display:flex;justify-content:space-between;font-size:17px;font-weight:600;border-bottom:3px solid var(--ink);padding-bottom:10px}
-.bill table{width:100%;border-collapse:collapse;font-size:19px;margin-top:4px}
-.bill td{padding:12px 0;border-bottom:1px solid var(--line)}
-.bill td:last-child{text-align:right;font-weight:800;white-space:nowrap;padding-left:12px}
-.bill td small{display:block;color:var(--sub);font-size:16px}
-.bill .sum td{border-bottom:0;border-top:3px solid var(--ink);font-size:24px;font-weight:800;padding-top:15px}
-.bill .ex{margin-top:10px;font-size:16px;color:var(--sub)}
-.bill .from{margin-top:14px;text-align:right;padding-right:92px;font-weight:800;font-size:19px;line-height:60px}
-.seal{position:absolute;right:24px;bottom:22px;width:74px;height:74px;border:3px solid var(--red);border-radius:50%;color:var(--red);font-weight:800;font-size:16px;line-height:1.15;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);opacity:.85}
-
-.sell{background:#E6EBF5}
-.sell .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:52px;align-items:center}
-.sell .sec-p{color:var(--sub)}
-.sell ol{list-style:none;counter-reset:s;display:grid;gap:12px}
-.sell li{counter-increment:s;background:#fff;border:3px solid var(--ink);border-radius:10px;padding:18px 20px 18px 74px;position:relative;font-size:20px}
-.sell li::before{content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--head);display:flex;align-items:center;justify-content:center;font-size:20px;padding-top:3px}
-.sell li b{font-weight:800}
-.sell .btn{margin-top:28px}
-
-.qa{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:40px 60px}
-.qa dt{font-weight:800;font-size:23px;letter-spacing:-.02em;display:flex;gap:10px}
-.qa dt::before{content:"Q";font-family:var(--head);color:var(--o)}
-.qa dd{margin-top:8px;color:var(--sub);font-size:20px;padding-left:30px}
-
-.ask{background:var(--g-dd);color:#fff}
-.ask .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
-.ask .sec-p{color:#D5DDEE}
-.big-tel{display:block;margin-top:28px;font-family:var(--head);font-size:clamp(42px,5vw,60px);letter-spacing:-.02em;color:var(--o-l);line-height:1.1}
-.ways{margin-top:24px;display:grid;gap:12px;font-size:20px;color:#E1E7F3}
-.ways span{display:flex;gap:10px;align-items:center}
-.ways i{font-size:26px;color:var(--o-l)}
-form{background:#fff;color:var(--ink);border-radius:12px;padding:30px;display:grid;gap:20px}
-.field{display:grid;gap:8px}
-.field label,.seg legend{font-size:18px;font-weight:800}
-.field input,.field select,.field textarea{width:100%;height:60px;border:2px solid #7C879C;border-radius:8px;background:#fff;padding:0 16px;font-size:20px}
-.field textarea{height:120px;padding:14px 16px;resize:vertical}
-.field input::placeholder,.field textarea::placeholder{color:#667089}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--g);box-shadow:0 0 0 4px rgba(20,43,84,.22)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.seg{border:0}
-.seg-row{margin-top:8px;display:grid;grid-template-columns:repeat(3,1fr);border:3px solid var(--ink);border-radius:10px;overflow:hidden}
-.seg input{position:absolute;opacity:0;pointer-events:none}
-.seg label{display:flex;align-items:center;justify-content:center;height:60px;font-weight:800;font-size:20px;cursor:pointer;background:#fff}
-.seg label + input + label{border-left:3px solid var(--ink)}
-.seg input:checked + label{background:var(--g);color:#fff}
-.seg input:focus-visible + label{outline:4px solid var(--o);outline-offset:-4px}
-.agree{display:flex;gap:11px;align-items:flex-start;font-size:17px;color:var(--sub)}
-.agree input{width:24px;height:24px;margin-top:2px;accent-color:var(--g);flex:none}
-.form-msg{font-size:18px;font-weight:700;color:var(--o-d);min-height:1.4em}
-
-footer{background:#0A1226;color:#B5BED1;font-size:16px;padding:38px 0 110px;line-height:1.8}
-footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;margin-bottom:12px}
-
-.bar{display:none}
-
-@media (max-width:1040px){
-  .menu{display:none}
-  .hero .in{grid-template-columns:1fr;padding-top:44px;padding-bottom:104px}
-  .check{justify-self:start;width:100%;max-width:460px;margin-top:18px;transform:rotate(1deg);box-shadow:7px 7px 0 var(--g-dd)}
-  .rent{grid-template-columns:1fr;gap:44px}
-  .sell .in,.ask .in{grid-template-columns:1fr;gap:36px}
-  .qa{grid-template-columns:1fr}
-  .board{border:0}
-  .board thead{display:none}
-  .board tbody{display:grid;gap:12px}
-  .board tr{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px 10px;border:3px solid var(--ink);border-radius:10px;padding:18px}
-  .board td{padding:0;border:0}
-  .board td.im{grid-column:1 / -1;grid-row:1;width:auto;margin-bottom:14px}
-  .shot{width:100%}
-  .shot i{font-size:36px}
-  .board td.nm{grid-column:1 / 3;grid-row:2;font-size:25px}
-  .board td.st{grid-column:3;grid-row:2;text-align:right;color:var(--g);align-self:center}
-  .board td.sp{grid-column:1 / -1;grid-row:3;margin-bottom:12px}
-  .board td[data-l]{grid-row:4;align-self:end}
-  .board td[data-l]::before{content:attr(data-l);display:block;font-size:16px;color:var(--sub);font-weight:700}
-  .board td.go{grid-column:1 / -1;grid-row:5;margin-top:14px}
-  .board td.go a{display:flex;justify-content:center;min-height:54px;font-size:19px}
-}
-@media (max-width:700px){
-  body{font-size:18px}
-  .in{padding:0 18px}
-  .util{display:none}
-  .top .in{height:70px}
-  .logo{width:196px;height:48px}
-  .logo img{width:222px;margin:-19px 0 0 -9px}
-  .call small{display:none}
-  .call a{font-size:24px}
-  .hero h1{font-size:clamp(34px,9.6vw,44px)}
-  .hero p{font-size:20px}
-  .hero-btns{flex-direction:column}
-  .hero-btns .btn{width:100%}
-  .pick{margin-top:-50px}
-  .pick ul{grid-template-columns:1fr;box-shadow:5px 5px 0 var(--ink)}
-  .pick li + li{border-left:0;border-top:3px solid var(--ink)}
-  .pick a{padding:18px 20px}
-  .pick b{font-size:25px}
-  .sec{padding:64px 0}
-  .sec-p{font-size:19px}
-  .board .pr{font-size:24px}
-  .board .rt{font-size:19px}
-  .yard-grid{grid-template-columns:1fr 1fr;grid-template-rows:260px 150px}
-  .ph.big{grid-row:1;grid-column:1 / 3}
-  .bill{padding:24px 18px;transform:none}
-  .bill table{font-size:18px}
-  .bill .sum td{font-size:21px}
-  .seal{right:16px;bottom:20px;width:64px;height:64px;font-size:14.5px}
-  .bill .from{padding-right:84px}
-  .sell li{font-size:19px;padding-left:68px}
-  .qa dt{font-size:21px}
-  .qa dd{font-size:19px}
-  .two{grid-template-columns:1fr}
-  form{padding:22px 18px}
-  .btn{width:100%}
-  .bar{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:3px solid var(--ink);padding:9px 10px calc(9px + env(safe-area-inset-bottom))}
-  .bar a{height:58px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:800;font-size:19px;border:2px solid var(--ink)}
-  .bar a i{font-size:22px}
-  .bar a.on{background:var(--o);border-color:var(--o);color:var(--ink)}
-}
-.call a,.big-tel{white-space:nowrap}
-.m-br{display:none}
-@media (max-width:520px){.m-br{display:inline}}
-.big-tel{font-size:clamp(36px,3.6vw,46px)}
-@media (max-width:1040px){.big-tel{font-size:min(10.8vw,56px)}}
-@media (max-width:480px){.top .in{gap:10px}.logo{width:150px;height:37px}.logo img{width:171px;margin:-15px 0 0 -7px}.call a{font-size:19px}}
-@media (max-width:350px){.logo{width:128px;height:31px}.logo img{width:146px;margin:-13px 0 0 -6px}.call a{font-size:16px}}
+.slider{margin-top:32px}
+.slides{list-style:none;position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+.slides li{flex:none;max-width:100%;scroll-snap-align:start;background:#D3D9E4;border-radius:8px;overflow:hidden}
+.slides img{display:block;width:auto;max-width:100%;height:clamp(240px,36vw,420px);object-fit:cover}
+.slider.on .slides{scrollbar-width:none}
+.slider.on .slides::-webkit-scrollbar{display:none}
+.slide-nav{display:none;margin-top:18px;align-items:center;gap:10px}
+.slider.on .slide-nav{display:flex}
+.slider.fits .slide-nav{display:none}
+.slide-nav button{width:60px;height:60px;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:10px;font-size:30px;cursor:pointer}
+.slide-nav button:active{transform:translateY(1px)}
+.slide-nav button:disabled{background:transparent;border-color:var(--line);color:#9AA3B5;cursor:default;transform:none}
+.slide-count{margin-left:10px;font-size:20px;font-weight:700;color:var(--sub)}
+.slide-count b{font-size:26px;color:var(--ink)}
+@media (hover:hover){.slide-nav button:not(:disabled):hover{background:var(--ink);color:#fff}}
+@media (max-width:700px){.slides li{max-width:88%}}
+.notes{list-style:none;display:grid;gap:6px}
+.notes li{position:relative;padding-left:18px}
+.notes li::before{content:"*";position:absolute;left:0;top:.12em}
+.notes b{color:var(--ink);font-weight:700}
 </style>
 </head>
 <body>
-
-<div class="draft">디자인 시안입니다. 금액과 재고는 예시이고 실제 정보로 바꿉니다.</div>
 
 <div class="util"><div class="in"><span>평일 <b>09:00~18:00</b> 상담, 카카오톡은 밤에도 접수</span><span>세금계산서 발행 | 전국 화물 배송</span></div></div>
 
@@ -287,7 +83,7 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
         <li><i class="ti ti-check" aria-hidden="true"></i>접이 장치<span>정상</span></li>
         <li><i class="ti ti-check" aria-hidden="true"></i>외관<span>도장 일부 벗겨짐</span></li>
       </ul>
-      <p class="ok">판정<b>A급 출고</b></p>
+      <p class="ok">판정<b>출고 가능</b></p>
     </div>
   </div>
 </section>
@@ -295,7 +91,7 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
 <div class="pick">
   <div class="in">
     <ul>
-      <li><a href="#price"><span><b>살래요</b><span>등급별 가격부터 보기</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="#price"><span><b>살래요</b><span>전시품, 중고 가격 보기</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
       <li><a href="#rent"><span><b>빌릴래요</b><span>하루부터 장기까지</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
       <li><a href="#sell"><span><b>팔래요</b><span>사진 보내고 견적 받기</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
     </ul>
@@ -306,20 +102,23 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
   <div class="in">
     <h2 class="sec-h">이번 주 시세</h2>
     <p class="sec-p">매주 월요일에 고칩니다. 20개 넘게 사시면 전화 주세요, 더 맞춰 드립니다.</p>
-    <span class="asof">2026.12.21 기준, 시안용 예시 금액</span>
+    <span class="asof">2026.12.23 단가 기준</span>
 
     <table class="board">
-      <thead><tr><th colspan="2">품목</th><th>규격</th><th>A급</th><th>B급</th><th>렌탈</th><th>재고</th><th></th></tr></thead>
+      <thead><tr><th colspan="2">품목</th><th>종류</th><th>전시품</th><th>중고</th><th>렌탈</th><th>재고</th><th></th></tr></thead>
       <tbody>
-        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/rolltainer.webp" alt="롤테이너 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">롤테이너</td><td class="sp">850 x 650 x 1700, 접이식</td><td class="pr" data-l="A급">12<em>만원</em></td><td class="pr" data-l="B급">9<em>만원</em></td><td class="rt" data-l="렌탈">월 1.5만원</td><td class="st">124대</td><td class="go"><a href="#ask">문의하기</a></td></tr>
-        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/handjack.webp" alt="핸드자키 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">핸드자키</td><td class="sp">2.5톤, 포크 1150</td><td class="pr" data-l="A급">25<em>만원</em></td><td class="pr" data-l="B급">18<em>만원</em></td><td class="rt" data-l="렌탈">주 3만원</td><td class="st">38대</td><td class="go"><a href="#ask">문의하기</a></td></tr>
-        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/stacker.webp" alt="수동 스태커 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">수동 스태커</td><td class="sp">1톤, 인양 1.6m</td><td class="pr" data-l="A급">65<em>만원</em></td><td class="pr" data-l="B급">50<em>만원</em></td><td class="rt" data-l="렌탈">주 8만원</td><td class="st">11대</td><td class="go"><a href="#ask">문의하기</a></td></tr>
-        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/pallet.jpg" alt="플라스틱 파렛트 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">플라스틱 파렛트</td><td class="sp">1100 x 1100</td><td class="pr" data-l="A급">1.2<em>만원</em></td><td class="pr" data-l="B급">0.8<em>만원</em></td><td class="rt" data-l="렌탈">월 2천원</td><td class="st">860장</td><td class="go"><a href="#ask">문의하기</a></td></tr>
-        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/mesh.jpg" alt="메쉬파레트 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">메쉬파레트</td><td class="sp">1000 x 800 x 850, 접이식</td><td class="pr" data-l="A급">9<em>만원</em></td><td class="pr" data-l="B급">7<em>만원</em></td><td class="rt" data-l="렌탈">월 1만원</td><td class="st">72대</td><td class="go"><a href="#ask">문의하기</a></td></tr>
-        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/dock.jpg" alt="이동식 도크 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">이동식 도크</td><td class="sp">컨테이너, 윙바디 상하차용</td><td class="pr" data-l="A급">450<em>만원</em></td><td class="pr" data-l="B급">320<em>만원</em></td><td class="rt" data-l="렌탈">월 40만원</td><td class="st">2대</td><td class="go"><a href="#ask">문의하기</a></td></tr>
+        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/rolltainer.webp" alt="롤테이너 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm"><a href="rolltainer.html">롤테이너</a></td><td class="sp" id="rollSpec">고리형 소형, 양문형 소형, 고리형 대형 외</td><td class="pr" data-l="전시품">13<em>만원~</em></td><td class="pr" data-l="중고">11.5<em>만원~</em></td><td class="rt" data-l="렌탈">2.5만원~</td><td class="st" id="rollTotal">2,852대</td><td class="go"><a href="rolltainer.html">재고 보기</a><a href="#ask" data-item="roll">문의하기</a></td></tr>
+        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/handjack.webp" alt="핸드자키 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">핸드자키</td><td class="sp" id="jackSpec">수동 2.5톤, 수동 3톤, 전동 2톤</td><td class="pr" data-l="전시품">25<em>만원~</em></td><td class="pr" data-l="중고">22<em>만원~</em></td><td class="rt" data-l="렌탈">2.5만원~</td><td class="st" id="jackTotal">151대</td><td class="go"><a href="#ask" data-item="jack">문의하기</a></td></tr>
+        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/stacker.webp" alt="수동 스태커 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm"><a href="stacker.html">스태커</a></td><td class="sp" id="stackSpec">반전동 1.5톤 (높이 3.0m), 반전동 2톤 (높이 1.6m) 외</td><td class="pr" data-l="전시품">155<em>만원~</em></td><td class="pr" data-l="중고">130<em>만원~</em></td><td class="rt" data-l="렌탈">15만원~</td><td class="st" id="stackTotal">29대</td><td class="go"><a href="stacker.html">재고 보기</a><a href="#ask" data-item="stack">문의하기</a></td></tr>
+        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/pallet.jpg" alt="플라스틱 파렛트 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm">플라스틱 파렛트</td><td class="sp" id="palletSpec">1100 x 1100</td><td class="pr" data-l="전시품"><em>문의</em></td><td class="pr" data-l="중고">3.5<em>만원</em></td><td class="rt" data-l="렌탈">5천원~</td><td class="st" id="palletTotal">31장</td><td class="go"><a href="#ask" data-item="pallet">문의하기</a></td></tr>
+        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/mesh.jpg" alt="메쉬파레트 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm"><a href="mesh.html">메쉬파레트</a></td><td class="sp" id="meshSpec">1200형 (바퀴 달 수 있음), 1200형 (바퀴 없음) 외</td><td class="pr" data-l="전시품">11.5<em>만원~</em></td><td class="pr" data-l="중고">6.5<em>만원~</em></td><td class="rt" data-l="렌탈">문의</td><td class="st" id="meshTotal">526대</td><td class="go"><a href="mesh.html">재고 보기</a><a href="#ask" data-item="mesh">문의하기</a></td></tr>
+        <tr><td class="im"><div class="shot"><i class="ti ti-camera" aria-hidden="true"></i><span>사진 자리</span><img src="photos/dock.jpg" alt="이동식 도크 대표 사진" loading="lazy" onload="if(this.naturalHeight>this.naturalWidth)this.classList.add('tall')" onerror="this.remove()"></div></td><td class="nm"><a href="dock.html">이동식 도크</a></td><td class="sp" id="dockSpec">일체형 10톤, 플랫폼 도크 10톤, 도크램프 10톤 외</td><td class="pr" data-l="전시품">400<em>만원~</em></td><td class="pr" data-l="중고">360<em>만원~</em></td><td class="rt" data-l="렌탈">25만원~</td><td class="st" id="dockTotal">29대</td><td class="go"><a href="dock.html">재고 보기</a><a href="#ask" data-item="dock">문의하기</a></td></tr>
       </tbody>
     </table>
-    <p class="board-foot">A급은 사용 흔적이 적고 소모품을 갈아 끼운 것, B급은 긁힘은 있어도 기능이 멀쩡한 것입니다. 부가세 별도.</p>
+    <ul class="board-foot notes">
+      <li><b>전시품</b> : 창고 등에 보관해놓고 사용하지 않은 제품</li>
+      <li><b>중고</b> : 렌탈로 사용되거나 사용하던 제품을 매입한 제품</li>
+    </ul>
   </div>
 </section>
 
@@ -327,10 +126,21 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
   <div class="in">
     <h2 class="sec-h">와서 보고 고르셔도 됩니다</h2>
     <p class="sec-p">사진과 실물이 다를까 걱정되면 창고로 오세요. 미리 연락 주시면 꺼내 놓겠습니다.</p>
-    <div class="yard-grid">
-      <div class="ph big pic"><img src="photos/yard-1.webp" alt="롤테이너와 스태커가 정리된 창고 내부" loading="lazy"></div>
-      <div class="ph pic"><img src="photos/yard-2.webp" alt="창고에 줄지어 보관 중인 롤테이너" loading="lazy"></div>
-      <div class="ph pic"><img src="photos/yard-3.webp" alt="윙바디 트럭에 출고 물량을 실은 모습" loading="lazy"></div>
+    <div class="slider" id="yardSlides">
+      <!-- 사진을 더 넣으려면 아래에 li 한 줄을 같은 모양으로 추가합니다 -->
+      <ul class="slides" tabindex="0" aria-label="창고 사진">
+        <li><img src="photos/yard-1.webp" width="1020" height="765" alt="롤테이너와 스태커가 정리된 창고 내부" loading="lazy" onerror="this.parentNode.remove()"></li>
+        <li><img src="photos/yard-4.jpg" width="1147" height="876" alt="야외에 높이 쌓아 둔 플라스틱 파렛트" loading="lazy" onerror="this.parentNode.remove()"></li>
+        <li><img src="photos/yard-2.webp" width="1020" height="765" alt="창고에 줄지어 보관 중인 롤테이너" loading="lazy" onerror="this.parentNode.remove()"></li>
+        <li><img src="photos/yard-6.jpg" width="1600" height="747" alt="지게차로 윙바디 트럭에 롤테이너를 싣는 모습" loading="lazy" onerror="this.parentNode.remove()" style="object-position:12% 50%"></li>
+        <li><img src="photos/yard-5.jpg" width="1440" height="1080" alt="나란히 겹쳐 세워 둔 파란색 철제 랙" loading="lazy" onerror="this.parentNode.remove()"></li>
+        <li><img src="photos/yard-3.webp" width="1233" height="812" alt="윙바디 트럭에 출고 물량을 실은 모습" loading="lazy" onerror="this.parentNode.remove()"></li>
+      </ul>
+      <div class="slide-nav">
+        <button type="button" data-go="-1" aria-label="이전 사진"><i class="ti ti-chevron-left" aria-hidden="true"></i></button>
+        <button type="button" data-go="1" aria-label="다음 사진"><i class="ti ti-chevron-right" aria-hidden="true"></i></button>
+        <p class="slide-count"><b id="slideNow">1</b> / <span id="slideAll">6</span></p>
+      </div>
     </div>
     <div class="yard-info">
       <span><i class="ti ti-map-pin" aria-hidden="true"></i>경기도 김포시 양촌읍 유현삭시로 26-1</span>
@@ -346,7 +156,7 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
       <p class="sec-p">롤테이너 20대를 2주 쓰는 경우의 견적서 예시입니다.</p>
       <ul>
         <li><b>길게 빌릴수록</b> 하루 단가가 내려갑니다.</li>
-        <li><b>보증금</b>은 반납하고 상태를 본 뒤 돌려드립니다.</li>
+        <li><b>보증금</b>은 이동식 도크를 빌리실 때만 받습니다.</li>
         <li>직접 실어 가시면 <b>운송비는 없습니다.</b></li>
         <li>쓰다가 마음에 들면 <b>구매로 바꿀 수 있습니다.</b></li>
       </ul>
@@ -355,12 +165,11 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
       <h3>견적서</h3>
       <div class="to"><span>OO유통 귀하</span><span>2026. 12. 22</span></div>
       <table>
-        <tr><td>롤테이너 렌탈 20대, 14일<small>대당 8,000원</small></td><td>160,000원</td></tr>
+        <tr><td>롤테이너 렌탈 20대, 14일<small>대당 29,000원</small></td><td>580,000원</td></tr>
         <tr><td>왕복 운송비<small>수도권, 5톤 1대 기준</small></td><td>120,000원</td></tr>
-        <tr><td>보증금<small>반납 후 환불</small></td><td>200,000원</td></tr>
-        <tr class="sum"><td>처음 내실 금액</td><td>480,000원</td></tr>
+        <tr class="sum"><td>처음 내실 금액</td><td>700,000원</td></tr>
       </table>
-      <p class="ex">시안용 예시 금액입니다. 부가세 별도.</p>
+      <p class="ex">운송비는 예시 금액입니다. 부가세 별도.</p>
       <p class="from">공급자 운반박사</p>
       <div class="seal" aria-hidden="true">운반<br>박사</div>
     </div>
@@ -387,7 +196,7 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
     <h2 class="sec-h">자주 받는 질문</h2>
     <dl class="qa">
       <div><dt>배송비는 얼마인가요?</dt><dd>품목, 수량, 지역마다 달라서 주소를 알려주시면 견적에 같이 적어 드립니다.</dd></div>
-      <div><dt>렌탈 중에 고장 나면요?</dt><dd>정상적으로 쓰다 난 고장은 바꿔 드립니다. 파손과 분실은 보증금에서 정산합니다.</dd></div>
+      <div><dt>렌탈 중에 고장 나면요?</dt><dd>정상적으로 쓰다 난 고장은 바꿔 드립니다. 파손과 분실은 따로 정산합니다.</dd></div>
       <div><dt>한두 개만 사도 되나요?</dt><dd>됩니다. 소량은 직접 가져가시거나 택배, 화물로 보냅니다.</dd></div>
       <div><dt>세금계산서 되나요?</dt><dd>판매, 렌탈, 매입 모두 세금계산서와 거래명세서를 발행합니다.</dd></div>
     </dl>
@@ -425,8 +234,9 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
         </div>
         <div class="field"><label for="f-qty">수량</label><input id="f-qty" name="qty" inputmode="numeric" placeholder="20대"></div>
       </div>
-      <div class="field"><label for="f-msg">내용</label><textarea id="f-msg" name="msg" placeholder="쓰실 기간, 받으실 지역, 원하는 등급"></textarea></div>
-      <label class="agree"><input type="checkbox" name="agree" required><span>상담을 위해 이름과 연락처를 수집하는 데 동의합니다.</span></label>
+      <div class="field"><label for="f-msg">내용</label><textarea id="f-msg" name="msg" placeholder="쓰실 기간, 받으실 지역, 전시품 또는 중고"></textarea></div>
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <label class="agree"><input type="checkbox" name="agree" required><span>상담을 위해 이름과 연락처를 수집하는 데 동의합니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기</a></span></label>
       <button class="btn b-green" type="submit">견적 문의 보내기</button>
       <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
     </form>
@@ -442,7 +252,7 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
     <p>경기도 김포시 양촌읍 유현삭시로 26-1</p>
     <p>견적 문의 <a href="tel:01050872829">010-5087-2829</a> | 대표전화 <a href="tel:028447289">02-844-7289</a></p>
     <p>이메일 <a href="mailto:kimshop19@naver.com">kimshop19@naver.com</a></p>
-    <p>개인정보처리방침 | 렌탈 이용약관</p>
+    <p><a href="privacy.html">개인정보처리방침</a></p>
   </div>
 </footer>
 
@@ -451,15 +261,52 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
   <a href="#ask"><i class="ti ti-message-circle" aria-hidden="true"></i>카톡</a>
   <a class="on" href="#ask">견적 문의</a>
 </nav>
-
+<script src="site.js" defer></script>
 <script>
-document.getElementById('askForm').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var f = e.target, msg = document.getElementById('formMsg');
-  if (!f.name.value.trim() || !f.tel.value.trim()) { msg.textContent = '이름과 연락처를 적어주세요.'; return; }
-  if (!f.agree.checked) { msg.textContent = '개인정보 수집에 동의해 주세요.'; return; }
-  msg.textContent = '시안이라 아직 전송되지 않습니다. 실제 사이트에서는 여기서 접수됩니다.';
-});
+(function () {
+  var box = document.getElementById('yardSlides');
+  if (!box || !('IntersectionObserver' in window)) return;
+  var track = box.querySelector('.slides');
+  var prev = box.querySelector('[data-go="-1"]');
+  var next = box.querySelector('[data-go="1"]');
+  var now = document.getElementById('slideNow');
+  var all = document.getElementById('slideAll');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timer = 0;
+
+  function update() {
+    var list = track.children, x = track.scrollLeft, max = track.scrollWidth - track.clientWidth;
+    var atEnd = x >= max - 2, i = 0, k;
+    for (k = 0; k < list.length; k++) { if (list[k].offsetLeft <= x + 4) i = k; }
+    if (atEnd) i = list.length - 1;
+    now.textContent = list.length ? i + 1 : 0;
+    all.textContent = list.length;
+    prev.disabled = x <= 2;
+    next.disabled = atEnd;
+    box.classList.toggle('fits', max <= 2);
+  }
+  function settle() { update(); clearTimeout(timer); timer = setTimeout(update, 400); }
+  function go(dir) {
+    var list = track.children, x = track.scrollLeft, to = null, k;
+    if (dir > 0) {
+      for (k = 0; k < list.length; k++) { if (list[k].offsetLeft > x + 4) { to = list[k].offsetLeft; break; } }
+    } else {
+      for (k = list.length - 1; k >= 0; k--) { if (list[k].offsetLeft < x - 4) { to = list[k].offsetLeft; break; } }
+    }
+    if (to !== null) track.scrollTo({ left: to, behavior: calm ? 'auto' : 'smooth' });
+  }
+
+  prev.addEventListener('click', function () { go(-1); });
+  next.addEventListener('click', function () { go(1); });
+  var io = new IntersectionObserver(settle, { root: track, threshold: [0, 0.5, 0.98] });
+  Array.prototype.forEach.call(track.children, function (li) { io.observe(li); });
+  track.addEventListener('scrollend', update);
+  new MutationObserver(settle).observe(track, { childList: true });
+  if ('ResizeObserver' in window) new ResizeObserver(update).observe(track);
+  box.classList.add('on');
+  update();
+})();
 </script>
+
 </body>
 </html>

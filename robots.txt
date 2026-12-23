@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://unbanbaksa.vercel.app/sitemap.xml
