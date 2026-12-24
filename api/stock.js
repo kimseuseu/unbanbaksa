@@ -86,12 +86,12 @@ function stackKind(name, info) {
   ];
 }
 
-// 핸드자키는 이름에 적힌 톤수와 전동 여부로 종류를 만든다
+// 핸드자키는 수동 2.5톤과 전동 2톤만 사이트에 올린다. 그 밖의 규격은 세지 않는다
 function jackKind(name) {
   const power = /전동/.test(name);
   const m = /([0-9.]+) *톤/.exec(name);
-  if (!m) return [(power ? 'e' : 'h') + '-zz', (power ? '전동' : '수동') + ' 핸드자키 (기타 규격)', '규격은 문의해 주세요', '대', false];
-  return [(power ? 'e-' : 'h-') + m[1], (power ? '전동 ' : '수동 ') + m[1] + '톤', '하중 ' + m[1] + '톤', '대', false];
+  if (!m || m[1] !== (power ? '2' : '2.5')) return null;
+  return power ? ['b-e2', '전동 2톤', '하중 2톤', '대', false] : ['a-h2.5', '수동 2.5톤', '하중 2.5톤', '대', false];
 }
 
 // 플라스틱 파렛트는 가로, 세로 치수로 종류를 만든다. 같은 탭의 메쉬파레트와 상자는 뺀다
