@@ -70,7 +70,7 @@
 (function () {
   var form = document.getElementById('askForm');
   if (!form) return;
-  var ITEMS = { roll: '롤테이너', dock: '이동식 도크', mesh: '메쉬파레트', stack: '스태커', jack: '핸드자키', pallet: '파렛트' };
+  var ITEMS = { roll: '롤테이너', dock: '이동식 도크', mesh: '메쉬파레트', stack: '스태커', jack: '핸드자키', pallet: '파레트' };
   function pick(code) { if (ITEMS[code]) form.item.value = ITEMS[code]; }
   var from = /[?&]item=([a-z]+)/.exec(location.search);
   if (from) pick(from[1]);

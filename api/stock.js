@@ -94,18 +94,27 @@ function jackKind(name) {
   return power ? ['b-e2', '전동 2톤', '하중 2톤', '대', false] : ['a-h2.5', '수동 2.5톤', '하중 2.5톤', '대', false];
 }
 
-// 플라스틱 파렛트는 가로, 세로 치수로 종류를 만든다. 같은 탭의 메쉬파레트와 상자는 뺀다
+// 파레트는 플라스틱과 아연도금 철파레트를 한 품목으로 묶는다.
+// 플라스틱 파레트는 가로, 세로 치수로 종류를 만든다. 같은 탭의 메쉬파레트와 상자는 뺀다
 function palletKind(name, info, type) {
   if (/메쉬/.test(name) || /상자/.test(type)) return null;
   const nums = (trim(info) || name).match(/[0-9]{3,4}/g) || [];
-  if (nums.length < 2) return ['p-zz', '기타 규격', '규격은 문의해 주세요', '장', false];
+  if (nums.length < 2) return ['p-zz', '플라스틱 기타 규격', '규격은 문의해 주세요', '장', false];
   const once = /일회용/.test(type);
-  return ['p-' + nums[0] + 'x' + nums[1] + (once ? 'o' : ''), nums[0] + ' x ' + nums[1] + (once ? ' (일회용)' : ''), nums.slice(0, 3).join(' x ') + 'mm', '장', false];
+  return ['p-' + nums[0] + 'x' + nums[1] + (once ? 'o' : ''), '플라스틱 ' + nums[0] + ' x ' + nums[1] + (once ? ' (일회용)' : ''), nums.slice(0, 3).join(' x ') + 'mm', '장', false];
+}
+
+// 아연도금 철파레트는 유형 줄에 적힌 가로, 세로 치수로 종류를 만든다
+function steelKind(name, info) {
+  const nums = trim(info).match(/[0-9]{3,4}/g) || [];
+  if (nums.length < 2) return ['s-zz', '아연도금 기타 규격', '규격은 문의해 주세요', '장', false];
+  return ['s-' + nums[0] + 'x' + nums[1], '아연도금 ' + nums[0] + ' x ' + nums[1], '철파레트 ' + nums[0] + ' x ' + nums[1] + 'mm', '장', false];
 }
 
 // 품목별로 읽을 탭. nameRow, infoRow, typeRow, qtyRow 는 그 탭에서 쓰는 줄 이름.
 // gradeRow 는 전시품, 중고가 적힌 줄. 안 적으면 출고지 바로 윗줄을 쓴다. kindOf 가 null 을 주면 그 칸은 세지 않는다.
 // qtyRow 가 없는 탭은 출고, 입고, 잔여 이름표 없이 세 칸씩 묶여 있다.
+// latest 가 켜진 탭은 날짜 줄이 오늘까지 이어지지 않았을 때, 적혀 있는 마지막 날의 잔여 수량을 쓴다.
 const GROUPS = {
   roll: { kinds: ROLL_KINDS, hideEmpty: ['etc'], tabs: [
     { gid: '829921394', nameRow: '제품', infoRow: '사이즈', qtyRow: '수량', kindOf: rollKind, min: 10 }
@@ -124,7 +133,8 @@ const GROUPS = {
     { gid: '0', nameRow: '품목', infoRow: '정보', gradeRow: '상태', qtyRow: '수량', only: /핸드자키/, kindOf: jackKind, min: 6 }
   ] },
   pallet: { kinds: [], hideEmpty: [], unit: '장', tabs: [
-    { gid: '903451008', nameRow: '제품', infoRow: '정보', typeRow: '유형', qtyRow: '입/출고 수량', only: /파레트/, kindOf: palletKind, min: 6 }
+    { gid: '903451008', nameRow: '제품', infoRow: '정보', typeRow: '유형', qtyRow: '입/출고 수량', only: /파레트/, kindOf: palletKind, min: 6 },
+    { gid: '1804687723', nameRow: '제품', infoRow: '유형', gradeRow: '상태', qtyRow: '입/출고 수량', kindOf: steelKind, min: 4, latest: true }
   ] }
 };
 
@@ -162,7 +172,13 @@ async function load(tab, today) {
   const iName = at(tab.nameRow), iInfo = at(tab.infoRow), iType = at(tab.typeRow), iWh = at('출고지'), iQ = at(tab.qtyRow);
   const iGrade = tab.gradeRow ? at(tab.gradeRow) : iWh - 1;
   if (iName < 0 || iInfo < 0 || iWh < 1 || iGrade < 0 || (tab.typeRow && iType < 0) || (tab.qtyRow && iQ < 0)) throw new Error('layout');
-  const iDay = at(today);
+  let iDay = at(today);
+  if (iDay < 0 && tab.latest) {
+    for (let i = rows.length - 1; i > iWh; i--) {
+      const d = trim(rows[i][0]);
+      if (/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(d) && d <= today) { iDay = i; break; }
+    }
+  }
   if (iDay < 0) throw new Error('no row for ' + today);
 
   const names = rows[iName], infos = rows[iInfo], grades = rows[iGrade], places = rows[iWh], day = rows[iDay];

@@ -75,6 +75,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .board th{background:var(--ink);color:#fff;font-weight:700;font-size:17px;padding:14px;text-align:left}
 .board td{padding:20px 14px;border-top:1px solid var(--line);vertical-align:middle}
 .board .nm{font-weight:800;font-size:23px;letter-spacing:-.02em}
+.board .nm-sub{display:block;font-size:17px;font-weight:700;letter-spacing:0;color:var(--sub)}
 .board .im{width:178px;padding:12px 0 12px 14px}
 .shot{position:relative;width:164px;aspect-ratio:4 / 3;background:#D3D9E4;color:#3A4560;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:16px;font-weight:700}
 .shot i{font-size:28px}
@@ -266,7 +267,9 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
 .facts li > div{padding:24px 28px}
 .facts li span{display:block;font-size:17px;font-weight:700;color:var(--sub)}
 .kinds.flat{margin-top:0}
-.others{margin-top:28px;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.others{margin-top:28px;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.others li{grid-column:span 2}
+.others li:nth-child(n+4){grid-column:span 3}
 .others a{display:flex;align-items:center;gap:16px;padding:12px;background:#fff;border:3px solid var(--ink);border-radius:10px;font-weight:800;font-size:23px;letter-spacing:-.02em}
 .others a:hover{background:var(--o-t)}
 .others .shot{width:112px;flex:none}
@@ -278,5 +281,6 @@ footer strong{display:block;font-family:var(--head);font-size:26px;color:#fff;ma
   .item-hero .in{grid-template-columns:1fr}
   .shot.big{max-width:520px;margin-top:10px;box-shadow:7px 7px 0 var(--g-dd)}
   .others{grid-template-columns:1fr}
+  .others li,.others li:nth-child(n+4){grid-column:auto}
 }
 @media (max-width:700px){.facts li > div{padding:16px 20px}}
