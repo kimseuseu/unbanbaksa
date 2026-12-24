@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unbanbaksa.vercel.app/sitemap.xml
+Sitemap: https://www.unbanbaksa.co.kr/sitemap.xml
